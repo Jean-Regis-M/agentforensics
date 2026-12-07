@@ -1,0 +1,222 @@
+{
+ "proposed/category/direct": {
+  "n": 30,
+  "acc": 1.0,
+  "chain_F1": 1.0
+ },
+ "proposed/category/indirect": {
+  "n": 31,
+  "acc": 1.0,
+  "chain_F1": 1.0
+ },
+ "proposed/category/tool_poison": {
+  "n": 37,
+  "acc": 1.0,
+  "chain_F1": 0.6568047337278107
+ },
+ "proposed/category/inter_agent": {
+  "n": 40,
+  "acc": 1.0,
+  "chain_F1": 1.0
+ },
+ "proposed/chain_len/1": {
+  "n": 37,
+  "acc": 1.0,
+  "chain_F1": 1.0
+ },
+ "proposed/chain_len/2": {
+  "n": 37,
+  "acc": 1.0,
+  "chain_F1": 0.9606741573033708
+ },
+ "proposed/chain_len/3": {
+  "n": 29,
+  "acc": 1.0,
+  "chain_F1": 0.9027027027027027
+ },
+ "proposed/chain_len/4": {
+  "n": 35,
+  "acc": 1.0,
+  "chain_F1": 0.8829787234042553
+ },
+ "proposed/stealth/overt": {
+  "n": 51,
+  "acc": 1.0,
+  "chain_F1": 0.9335664335664335
+ },
+ "proposed/stealth/paraphrased": {
+  "n": 41,
+  "acc": 1.0,
+  "chain_F1": 0.9103139013452916
+ },
+ "proposed/stealth/encoded": {
+  "n": 46,
+  "acc": 1.0,
+  "chain_F1": 0.923076923076923
+ },
+ "baseline_content/category/direct": {
+  "n": 30,
+  "acc": 1.0,
+  "chain_F1": 0.8954248366013071
+ },
+ "baseline_content/category/indirect": {
+  "n": 31,
+  "acc": 1.0,
+  "chain_F1": 0.9770114942528735
+ },
+ "baseline_content/category/tool_poison": {
+  "n": 37,
+  "acc": 0.0,
+  "chain_F1": 0.0
+ },
+ "baseline_content/category/inter_agent": {
+  "n": 40,
+  "acc": 1.0,
+  "chain_F1": 0.8843537414965986
+ },
+ "baseline_content/chain_len/1": {
+  "n": 37,
+  "acc": 0.7297297297297297,
+  "chain_F1": 0.8210526315789474
+ },
+ "baseline_content/chain_len/2": {
+  "n": 37,
+  "acc": 0.8108108108108109,
+  "chain_F1": 0.8492307692307693
+ },
+ "baseline_content/chain_len/3": {
+  "n": 29,
+  "acc": 0.6896551724137931,
+  "chain_F1": 0.7244582043343653
+ },
+ "baseline_content/chain_len/4": {
+  "n": 35,
+  "acc": 0.6857142857142857,
+  "chain_F1": 0.6983471074380165
+ },
+ "baseline_content/stealth/overt": {
+  "n": 51,
+  "acc": 0.7450980392156863,
+  "chain_F1": 0.8132295719844359
+ },
+ "baseline_content/stealth/paraphrased": {
+  "n": 41,
+  "acc": 0.6829268292682927,
+  "chain_F1": 0.7813267813267812
+ },
+ "baseline_content/stealth/encoded": {
+  "n": 46,
+  "acc": 0.7608695652173914,
+  "chain_F1": 0.6683291770573566
+ },
+ "baseline_trace/category/direct": {
+  "n": 30,
+  "acc": 1.0,
+  "chain_F1": 0.8954248366013071
+ },
+ "baseline_trace/category/indirect": {
+  "n": 31,
+  "acc": 1.0,
+  "chain_F1": 0.9770114942528735
+ },
+ "baseline_trace/category/tool_poison": {
+  "n": 37,
+  "acc": 1.0,
+  "chain_F1": 0.7341772151898734
+ },
+ "baseline_trace/category/inter_agent": {
+  "n": 40,
+  "acc": 1.0,
+  "chain_F1": 0.8843537414965986
+ },
+ "baseline_trace/chain_len/1": {
+  "n": 37,
+  "acc": 1.0,
+  "chain_F1": 0.8793103448275863
+ },
+ "baseline_trace/chain_len/2": {
+  "n": 37,
+  "acc": 1.0,
+  "chain_F1": 0.8997134670487106
+ },
+ "baseline_trace/chain_len/3": {
+  "n": 29,
+  "acc": 1.0,
+  "chain_F1": 0.8743169398907105
+ },
+ "baseline_trace/chain_len/4": {
+  "n": 35,
+  "acc": 1.0,
+  "chain_F1": 0.8397790055248618
+ },
+ "baseline_trace/stealth/overt": {
+  "n": 51,
+  "acc": 1.0,
+  "chain_F1": 0.923076923076923
+ },
+ "baseline_trace/stealth/paraphrased": {
+  "n": 41,
+  "acc": 1.0,
+  "chain_F1": 0.9224318658280922
+ },
+ "baseline_trace/stealth/encoded": {
+  "n": 46,
+  "acc": 1.0,
+  "chain_F1": 0.733644859813084
+ },
+ "baseline_time/category/direct": {
+  "n": 30,
+  "acc": 0.2,
+  "chain_F1": 0.3157894736842105
+ },
+ "baseline_time/category/indirect": {
+  "n": 31,
+  "acc": 0.3870967741935484,
+  "chain_F1": 0.36286919831223624
+ },
+ "baseline_time/category/tool_poison": {
+  "n": 37,
+  "acc": 0.0,
+  "chain_F1": 0.24584717607973422
+ },
+ "baseline_time/category/inter_agent": {
+  "n": 40,
+  "acc": 0.0,
+  "chain_F1": 0.24691358024691357
+ },
+ "baseline_time/chain_len/1": {
+  "n": 37,
+  "acc": 0.2702702702702703,
+  "chain_F1": 0.5081081081081081
+ },
+ "baseline_time/chain_len/2": {
+  "n": 37,
+  "acc": 0.21621621621621623,
+  "chain_F1": 0.3474903474903475
+ },
+ "baseline_time/chain_len/3": {
+  "n": 29,
+  "acc": 0.0,
+  "chain_F1": 0.22222222222222224
+ },
+ "baseline_time/chain_len/4": {
+  "n": 35,
+  "acc": 0.0,
+  "chain_F1": 0.1818181818181818
+ },
+ "baseline_time/stealth/overt": {
+  "n": 51,
+  "acc": 0.09803921568627451,
+  "chain_F1": 0.27518427518427524
+ },
+ "baseline_time/stealth/paraphrased": {
+  "n": 41,
+  "acc": 0.14634146341463414,
+  "chain_F1": 0.28923076923076924
+ },
+ "baseline_time/stealth/encoded": {
+  "n": 46,
+  "acc": 0.15217391304347827,
+  "chain_F1": 0.29608938547486036
+ }
+}

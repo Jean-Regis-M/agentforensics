@@ -1,0 +1,33 @@
+{
+ "machine": {
+  "cpu": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+  "python": "3.12.10",
+  "os": "Windows-11-10.0.26200-SP0"
+ },
+ "n_events_timed": 26628,
+ "baseline_ms": {
+  "median": 0.0116,
+  "p95": 0.024
+ },
+ "proposed_ms": {
+  "median": 0.0397,
+  "p95": 0.08056499999999979
+ },
+ "overhead_median_of_scenario_medians_ms": 0.0275,
+ "fsync_append_ms": {
+  "median": 1.17285,
+  "p95": 1.5185499999999998
+ },
+ "verify_ms_per_log_median": 0.51805,
+ "reconstruct_ms_per_log_median": 0.1866,
+ "reconstruct_scale_ms": {
+  "100": 0.13869999975213432,
+  "1000": 1.048600000103761,
+  "10000": 5.567400000018097,
+  "100000": 126.60069999992629
+ },
+ "mean_bytes_baseline": 147.8302163136548,
+ "mean_bytes_proposed": 576.3954484001803,
+ "storage_ratio": 3.8990367651037503,
+ "total_events_test": 8876
+}

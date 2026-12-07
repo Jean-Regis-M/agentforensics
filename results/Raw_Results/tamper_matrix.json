@@ -1,0 +1,903 @@
+[
+ {
+  "config": "hash_only",
+  "attack": "no_key_modify",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hash_only",
+  "attack": "no_key_insert",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hash_only",
+  "attack": "no_key_delete",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hash_only",
+  "attack": "no_key_reorder",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hash_only",
+  "attack": "recompute_modify",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hash_only",
+  "attack": "recompute_insert",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hash_only",
+  "attack": "recompute_delete",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hash_only",
+  "attack": "recompute_reorder",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hash_only",
+  "attack": "compromise_after",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hash_only",
+  "attack": "compromise_before",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hash_only",
+  "attack": "truncate_tail",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "no_key_modify",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "no_key_insert",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "no_key_delete",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "no_key_reorder",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "recompute_modify",
+  "trials": 500,
+  "detected": 459,
+  "reasons": {
+   "anchor_mismatch": 459
+  },
+  "rate": 0.918,
+  "ci95": [
+   0.8904010568890371,
+   0.9405145362644117
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "recompute_insert",
+  "trials": 500,
+  "detected": 455,
+  "reasons": {
+   "anchor_mismatch": 455
+  },
+  "rate": 0.91,
+  "ci95": [
+   0.881427078322658,
+   0.9335959912454309
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "recompute_delete",
+  "trials": 500,
+  "detected": 458,
+  "reasons": {
+   "anchor_mismatch": 448,
+   "anchor_beyond_log_truncated": 10
+  },
+  "rate": 0.916,
+  "ci95": [
+   0.8881516987545879,
+   0.9387909413916523
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "recompute_reorder",
+  "trials": 500,
+  "detected": 494,
+  "reasons": {
+   "anchor_mismatch": 494
+  },
+  "rate": 0.988,
+  "ci95": [
+   0.974065072734663,
+   0.9955838277141984
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "compromise_after",
+  "trials": 500,
+  "detected": 364,
+  "reasons": {
+   "anchor_mismatch": 364
+  },
+  "rate": 0.728,
+  "ci95": [
+   0.6867223651510037,
+   0.7665574611271357
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "compromise_before",
+  "trials": 500,
+  "detected": 495,
+  "reasons": {
+   "anchor_mismatch": 495
+  },
+  "rate": 0.99,
+  "ci95": [
+   0.9768186119303404,
+   0.9967452785929758
+  ]
+ },
+ {
+  "config": "hash_anchor16",
+  "attack": "truncate_tail",
+  "trials": 500,
+  "detected": 392,
+  "reasons": {
+   "anchor_beyond_log_truncated": 392
+  },
+  "rate": 0.784,
+  "ci95": [
+   0.745302093772969,
+   0.8193008639763387
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "no_key_modify",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "no_key_insert",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "no_key_delete",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "no_key_reorder",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "recompute_modify",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "recompute_insert",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "recompute_delete",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "recompute_reorder",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "compromise_after",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "compromise_before",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hmac_static",
+  "attack": "truncate_tail",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "no_key_modify",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "no_key_insert",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "no_key_delete",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "no_key_reorder",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "recompute_modify",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "recompute_insert",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "recompute_delete",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "recompute_reorder",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "compromise_after",
+  "trials": 500,
+  "detected": 361,
+  "reasons": {
+   "anchor_mismatch": 361
+  },
+  "rate": 0.722,
+  "ci95": [
+   0.680494836024725,
+   0.7608571425598027
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "compromise_before",
+  "trials": 500,
+  "detected": 497,
+  "reasons": {
+   "anchor_mismatch": 497
+  },
+  "rate": 0.994,
+  "ci95": [
+   0.9825663262740865,
+   0.9987609424564593
+  ]
+ },
+ {
+  "config": "hmac_static_anchor16",
+  "attack": "truncate_tail",
+  "trials": 500,
+  "detected": 412,
+  "reasons": {
+   "anchor_beyond_log_truncated": 412
+  },
+  "rate": 0.824,
+  "ci95": [
+   0.7877324296532344,
+   0.8563814050773387
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "no_key_modify",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "no_key_insert",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "no_key_delete",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "no_key_reorder",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "recompute_modify",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "recompute_insert",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "recompute_delete",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "recompute_reorder",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "compromise_after",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "compromise_before",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving",
+  "attack": "truncate_tail",
+  "trials": 500,
+  "detected": 0,
+  "reasons": {},
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.007350610051907786
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "no_key_modify",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "no_key_insert",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "hash_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "no_key_delete",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "no_key_reorder",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "sequence_gap": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "recompute_modify",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "recompute_insert",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "recompute_delete",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "recompute_reorder",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "compromise_after",
+  "trials": 500,
+  "detected": 358,
+  "reasons": {
+   "anchor_mismatch": 358
+  },
+  "rate": 0.716,
+  "ci95": [
+   0.6742760002852761,
+   0.7551480746176156
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "compromise_before",
+  "trials": 500,
+  "detected": 500,
+  "reasons": {
+   "mac_mismatch": 500
+  },
+  "rate": 1.0,
+  "ci95": [
+   0.9926493899480923,
+   1.0
+  ]
+ },
+ {
+  "config": "hmac_evolving_anchor16",
+  "attack": "truncate_tail",
+  "trials": 500,
+  "detected": 395,
+  "reasons": {
+   "anchor_beyond_log_truncated": 395
+  },
+  "rate": 0.79,
+  "ci95": [
+   0.7516321895128466,
+   0.8248977747071499
+  ]
+ }
+]

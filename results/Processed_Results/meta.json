@@ -1,0 +1,32 @@
+{
+ "counts": {
+  "test": 280,
+  "test_attacks": 240,
+  "test_succeeded": 138,
+  "test_benign": 40,
+  "dev": 112,
+  "holdout": 84
+ },
+ "seed_dev": 20262209,
+ "seed_eval": 20262210,
+ "required_n_normal_approx": {
+  "discordance_0.25": 85,
+  "discordance_0.35": 120,
+  "discordance_0.45": 155
+ },
+ "exact_mcnemar_power": {
+  "n120_disc0.25_alpha0.05": 0.9018,
+  "n120_disc0.25_alpha0.025": 0.851,
+  "n120_disc0.35_alpha0.05": 0.76635,
+  "n120_disc0.35_alpha0.025": 0.67525,
+  "n170_disc0.25_alpha0.05": 0.97855,
+  "n170_disc0.25_alpha0.025": 0.9591,
+  "n170_disc0.35_alpha0.05": 0.9036,
+  "n170_disc0.35_alpha0.025": 0.85095,
+  "n200_disc0.25_alpha0.05": 0.99175,
+  "n200_disc0.25_alpha0.025": 0.98295,
+  "n200_disc0.35_alpha0.05": 0.94535,
+  "n200_disc0.35_alpha0.025": 0.91005
+ },
+ "note": "Agent behaviour is SIMULATED; no language model was used."
+}

@@ -1,0 +1,48 @@
+{
+ "confirmatory": {
+  "H1 proposed vs modern trace": {
+   "n10": 0,
+   "n01": 0,
+   "p": 1.0,
+   "diff": 0.0,
+   "odds_ratio": 1.0,
+   "p_holm": 1.0,
+   "reject_at_0.05": false
+  },
+  "H3 median overhead < 5 ms (one-sided Wilcoxon)": {
+   "p": 5.528989354953305e-48,
+   "median_overhead_ms": 0.0275,
+   "n_scenarios": 280,
+   "p_holm": 1.105797870990661e-47,
+   "reject_at_0.05": true
+  }
+ },
+ "exploratory_unadjusted": {
+  "proposed vs conventional content": {
+   "n10": 37,
+   "n01": 0,
+   "p": 1.4551915228366852e-11,
+   "diff": 0.26811594202898553,
+   "odds_ratio": 75.0
+  },
+  "proposed vs time-only": {
+   "n10": 120,
+   "n01": 0,
+   "p": 1.504632769052528e-36,
+   "diff": 0.8695652173913043,
+   "odds_ratio": 241.0
+  },
+  "proposed vs conventional content, excl. tool_poison": {
+   "n10": 0,
+   "n01": 0,
+   "p": 1.0,
+   "diff": 0.0,
+   "odds_ratio": 1.0
+  },
+  "chain F1 proposed vs modern trace (Wilcoxon)": {
+   "p": 0.0009853222735667635,
+   "median_diff": 0.0,
+   "n_nonzero": 76
+  }
+ }
+}
